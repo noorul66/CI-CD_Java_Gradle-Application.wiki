@@ -1,8 +1,1 @@
-[Creating-Docker-hosted-repository-in-Nexus-and-pushing-the-docker-image-through-Jenkins.md](https://github.com/noorul66/CI-CD_Java_Gradle-Application/files/11878163/Creating-Docker-hosted-repository-in-Nexus-and-pushing-the-docker-image-through-Jenkins.md)
-[Creating-Helm-hosted-repository-in-Nexus-and-Pushing-the-helm-charts.md](https://github.com/noorul66/CI-CD_Java_Gradle-Application/files/11878164/Creating-Helm-hosted-repository-in-Nexus-and-Pushing-the-helm-charts.md)
-[Home.md](https://github.com/noorul66/CI-CD_Java_Gradle-Application/files/11878165/Home.md)
-[How-to-pull-the-images-from-private-repository-(-nexus-)-to-k8s-kubeadm-cluster.md](https://github.com/noorul66/CI-CD_Java_Gradle-Application/files/11878166/How-to-pull-the-images-from-private-repository-.-nexus-.-to-k8s-kubeadm-cluster.md)
-[Integrating-Sonarqube-with-Jenkins.md](https://github.com/noorul66/CI-CD_Java_Gradle-Application/files/11878167/Integrating-Sonarqube-with-Jenkins.md)
-[Configuring-mail-server-in-Jenkins-(-Gmail-).md](https://github.com/noorul66/CI-CD_Java_Gradle-Application/files/11878168/Configuring-mail-server-in-Jenkins-.-Gmail-.md)
-[Configuring-PR-based-trigger-in-Jenkins.md](https://github.com/noorul66/CI-CD_Java_Gradle-Application/files/11878169/Configuring-PR-based-trigger-in-Jenkins.md)
-[connecting-jenkins-with-kubernetes-cluster.md](https://github.com/noorul66/CI-CD_Java_Gradle-Application/files/11878170/connecting-jenkins-with-kubernetes-cluster.md)
+.
